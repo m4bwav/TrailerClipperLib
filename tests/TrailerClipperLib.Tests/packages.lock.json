@@ -43,8 +43,8 @@
       },
       "FFMpegCore": {
         "type": "Transitive",
-        "resolved": "5.5.0",
-        "contentHash": "KVqajQUb9W7IysZGw05SwQURARyNoEIs798kIbkTDX7LfWgoivejtvsui0yJv0HLHH1tQiMiSWSW4eMR5zFUvw==",
+        "resolved": "6.0.0",
+        "contentHash": "KOryAIsgh/qE5fsEaeL3etmMp/7nxmy40w5lUGcUyg+Dp0TSWn/R+kbzcqgVvAoKeC9NR5rQZJ2Gm4s/9f6gFw==",
         "dependencies": {
           "Instances": "3.1.0",
           "System.Text.Json": "9.0.10"
@@ -241,7 +241,7 @@
       "TrailerClipper": {
         "type": "Project",
         "dependencies": {
-          "FFMpegCore": "[5.5.0, )",
+          "FFMpegCore": "[6.0.0, )",
           "System.Text.Json": "[10.0.12, )"
         }
       }
@@ -287,8 +287,8 @@
       },
       "FFMpegCore": {
         "type": "Transitive",
-        "resolved": "5.5.0",
-        "contentHash": "KVqajQUb9W7IysZGw05SwQURARyNoEIs798kIbkTDX7LfWgoivejtvsui0yJv0HLHH1tQiMiSWSW4eMR5zFUvw==",
+        "resolved": "6.0.0",
+        "contentHash": "KOryAIsgh/qE5fsEaeL3etmMp/7nxmy40w5lUGcUyg+Dp0TSWn/R+kbzcqgVvAoKeC9NR5rQZJ2Gm4s/9f6gFw==",
         "dependencies": {
           "Instances": "3.1.0"
         }
@@ -380,7 +380,7 @@
       "TrailerClipper": {
         "type": "Project",
         "dependencies": {
-          "FFMpegCore": "[5.5.0, )"
+          "FFMpegCore": "[6.0.0, )"
         }
       }
     },
